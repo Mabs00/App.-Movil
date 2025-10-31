@@ -1,50 +1,87 @@
-# Welcome to your Expo app 👋
+# App de Evaluación - React Native con Expo
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicación móvil desarrollada con React Native, Expo y TypeScript que implementa un sistema de login con navegación por tabs.
 
-## Get started
+## 🚀 Características
 
-1. Install dependencies
+- ✅ Pantalla de Login con validación
+- ✅ Navegación con Expo Router
+- ✅ Tab Navigation (Home y Perfil)
+- ✅ Gestión de estado con React Hooks
+- ✅ TypeScript
+- ✅ Paso de parámetros entre pantallas
 
-   ```bash
-   npm install
-   ```
+## 🎥 Video Demostración
 
-2. Start the app
+https://youtube.com/shorts/Bac3y11Yo3E
 
-   ```bash
-   npx expo start
-   ```
+> En el video se muestra:
+> - Validación de campos vacíos
+> - Validación de contraseña incorrecta
+> - Login exitoso con credenciales correctas
+> - Navegación entre tabs
+> - Visualización del email en el perfil
 
-In the output, you'll find options to open the app in a
+## 🔧 Tecnologías Utilizadas
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- React Native
+- Expo
+- TypeScript
+- Expo Router
+- @expo/vector-icons
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 📱 Instalación y Ejecución
 
-## Get a fresh project
-
-When you're ready, run:
-
+1. Clona el repositorio
 ```bash
-npm run reset-project
+git clone [tu-repositorio]
+cd mike_exe-app
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+2. Instala las dependencias
+```bash
+npm install
+```
 
-## Learn more
+3. Inicia el proyecto
+```bash
+npx expo start
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+4. Escanea el código QR con la app Expo Go en tu dispositivo móvil
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 🔑 Credenciales de Prueba
 
-## Join the community
+- **Email**: Cualquier email válido
+- **Contraseña**: `1234`
 
-Join our community of developers creating universal apps.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+## ✨ Funcionalidades Implementadas
+
+### Pantalla de Login
+- Campo de email con teclado optimizado
+- Campo de contraseña con modo seguro (oculta el texto)
+- Validación de campos vacíos
+- Validación de contraseña (debe ser "1234")
+- Mensajes de error descriptivos
+- Navegación automática al login exitoso
+
+### Pantalla Home
+- Mensaje de bienvenida
+- Diseño limpio y moderno
+- Confirmación visual de login exitoso
+
+### Pantalla Perfil
+- Muestra el email ingresado en el login
+- Avatar con icono
+- Tarjeta de información personal
+- Estadísticas de usuario
+
+## 👨‍💻 Autor
+
+Michael Bustamante
+
+## 📄 Licencia
+
+Este proyecto fue desarrollado como parte de una evaluación académica.
